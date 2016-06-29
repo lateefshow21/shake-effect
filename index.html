@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Shake</title>
+  <style>
+    body { background: #f1c40f; height: 100vh; display: flex; justify-content: center; align-items: center; margin: 0; }
+    button { padding: 15px 30px; background: #e74c3c; color: white; border: none; border-radius: 8px; cursor: pointer; }
+    .shake { animation: shake 0.5s; }
+    @keyframes shake { 0%,100% { transform: translateX(0); } 25% { transform: translateX(-10px); } 75% { transform: translateX(10px); } }
+  </style>
+</head>
+<body>
+  <button onclick="this.classList.add('shake');setTimeout(()=>this.classList.remove('shake'),500)">Shake Me</button>
+</body>
+</html>
